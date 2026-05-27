@@ -1,0 +1,21 @@
+# IntelliJ
+.idea/
+*.iml
+
+# React / Node
+client/node_modules/
+client/build/
+client/dist/
+client/.env
+
+# Spring Boot / Java
+demo/target/
+*.class
+*.jar
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

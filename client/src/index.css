@@ -1,0 +1,32 @@
+:root {
+  color-scheme: dark;
+  font-family: "Assistant", system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #070b14;
+  color: #e5e7eb;
+  --surface: #0b1220;
+  --border: rgba(148, 163, 184, 0.16);
+  --text: #e5e7eb;
+  --text-muted: #94a3b8;
+  --primary: #ff3d71;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  direction: rtl;
+  background: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
